@@ -6,19 +6,6 @@ Assistente Administrativo no PCM (Planejamento e Controle de Manutenção) da AT
 
 Técnico em Eletromecânica Industrial (SENAI) e estudante do 7º semestre de Ciência da Computação (UNEMAT). Objetivo: atuar como Analista de Dados.
 
-## Destaque: previsão de safra de soja (TCC)
-
-Sistema que estima a produtividade de soja por município no Brasil, a partir de dados abertos do IBGE e de clima da NASA.
-
-- Pipeline automatizado em Python com GitHub Actions, atualizado semanalmente
-- Modelos Ridge, Random Forest, LightGBM e XGBoost, com validação temporal
-- Erro médio de 6,4 sc/ha nos testes de 2010 a 2025, 18,6% menor que a tendência linear
-- Site com login, mapa e ranking, sobre Firebase
-
-`Python` `Machine Learning` `GitHub Actions` `Firestore`
-
-[Site](https://safra-mt.web.app) · [Repositório](https://github.com/HEICPORTO/safra-mt)
-
 ## Projetos profissionais
 
 *Sistemas internos: código e dados não são públicos.*
