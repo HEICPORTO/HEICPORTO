@@ -23,7 +23,7 @@ Técnico em Eletromecânica Industrial (SENAI) e estudante do 7º semestre de Ci
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | **GS Auto Vendas** | Site de venda de veículos com catálogo, filtros, painel administrativo e contato por WhatsApp. | HTML, CSS, JavaScript, Firestore |
-| **[Dash de Estudos](https://heicporto.github.io/estudos/)** | Painel para organizar tarefas, aulas e treino de perguntas. | HTML, CSS, JavaScript |
+| **[Dash de Estudos](https://heicporto.github.io/painel-estudos/estudos/)** | Painel para organizar tarefas, aulas e treino de perguntas. | HTML, CSS, JavaScript |
 
 ## Competências
 
